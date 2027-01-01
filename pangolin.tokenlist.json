@@ -4,10 +4,10 @@
   "keywords": [],
   "version": {
     "major": 12,
-    "minor": 27,
+    "minor": 28,
     "patch": 0
   },
-  "timestamp": "2026-07-28T01:00:00+00:00",
+  "timestamp": "2027-01-01T17:16:03+00:00",
   "tokens": [
     {
       "chainId": 1351057110,
@@ -2776,6 +2776,14 @@
       "name": "Bob's Petroleum",
       "symbol": "BOB",
       "logoURI": "https://raw.githubusercontent.com/pangolindex/tokens/main/assets/43114/0x2F524f453430520ca26E5485017aBAA80231C53D/logo_48.png"
+    },
+    {
+      "chainId": 43114,
+      "address": "0x751C37762005D3Ff5203DD098b986C07fD5e43B9",
+      "decimals": 18,
+      "name": "Cuprium",
+      "symbol": "CUPRM",
+      "logoURI": "https://raw.githubusercontent.com/pangolindex/tokens/main/assets/43114/0x751C37762005D3Ff5203DD098b986C07fD5e43B9/logo_48.png"
     }
   ]
 }
